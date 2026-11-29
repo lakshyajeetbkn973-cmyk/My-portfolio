@@ -1093,3 +1093,28 @@
         scroll-behavior: auto !important;
       }
     }
+.github-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 10px 18px;
+
+  background: #101d35;
+  color: #ffffff;
+  text-decoration: none;
+
+  border: 1px solid #d4af37;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.github-btn:hover {
+  background: #d4af37;
+  color: #101d35;
+  transform: translateY(-3px);
+}
